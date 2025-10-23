@@ -1,0 +1,15 @@
+name: "Gone"
+website_url: "https://gone.hauken.us/"
+source_code_url: "https://github.com/haukened/gone"
+description: "Gone is a lightweight, modern, secure pastebin for one-time secret sharing. It leverages modern webcrypto APIs, focuses on clean maintainable code, and is easy to deploy."
+licenses:
+  - AGPL-3.0
+platforms:
+  - Golang
+  - CommonJS
+  - Docker
+tags:
+  - Pastebins
+depends_3rdparty: false
+demo_url: "https://gone.hauken.us/"
+related_software_url: ""
